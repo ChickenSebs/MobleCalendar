@@ -1,0 +1,6 @@
+{
+  "databaseConnectionString": "Server=127.0.0.1;Port=3306;Database=teamproject;Uid=YOUR_DB_USER;Pwd=YOUR_DB_PASSWORD;",
+  "smtpUsername": "YOUR_EMAIL_ADDRESS",
+  "smtpPassword": "YOUR_MAIL_APP_PASSWORD",
+  "smtpFromAddress": "YOUR_EMAIL_ADDRESS"
+}
